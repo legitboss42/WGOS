@@ -6,8 +6,8 @@ const DEFAULT_SIGNATURE = [
   "Admin",
   "Web Growth",
   "Build. Grow. Monetize.",
-  "admin@webgrowth.info",
-  "https://webgrowth.info",
+  "admin@webgrowth.tech",
+  "https://webgrowth.tech",
 ].join("\n");
 
 export function parseCsv(text) {
@@ -56,7 +56,7 @@ export function firstEmail(value) {
   return match ? match[0] : "";
 }
 
-export function createOutreachState({ missionId, leads = [], sentMessages = [], defaultSender = "admin@webgrowth.info" }) {
+export function createOutreachState({ missionId, leads = [], sentMessages = [], defaultSender = "admin@webgrowth.tech" }) {
   const sentByLead = new Map(sentMessages.map((message) => [message.leadId, message]));
   const records = leads.map((lead) => {
     const recipient = firstEmail(lead.public_email);

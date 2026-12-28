@@ -18,7 +18,7 @@ test("capability registry reports unavailable integrations truthfully", () => {
 
 test("read-only adapters pause when capability is unavailable", async () => {
   const searchConsole = createSearchConsoleAdapter({ env: {} });
-  const result = await searchConsole.readProperty("https://webgrowth.info/");
+  const result = await searchConsole.readProperty("https://webgrowth.tech/");
 
   assert.equal(result.status, "PAUSED");
   assert.equal(result.pause.status, "WAITING_CAPABILITY");
